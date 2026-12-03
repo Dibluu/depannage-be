@@ -4,7 +4,7 @@ import { activeTrades, activeRegions, isActive } from '../lib/seo/rollout'
 import { absolute, ANNUAIRE_PATH, tradeUrl, regionUrl, communeUrl, pricesUrl, legalUrl } from '../lib/seo/routes'
 
 // Only published (active-wave) pages are listed, with their FR/NL alternates.
-const LAST_CONTENT_UPDATE = new Date('2026-09-28')
+const LAST_CONTENT_UPDATE = new Date('2026-12-03')
 
 function entry(path, alternates, priority) {
   const languages = {}
